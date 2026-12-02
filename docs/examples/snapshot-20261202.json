@@ -1,0 +1,577 @@
+{
+  "generated_at": "2026-12-02T15:33:06.153403+00:00",
+  "universe": "Universe: a curated watchlist of 30 established Solana tokens in 7 narratives; 30 passed coin-id verification against the CoinGecko API this run.",
+  "attribution": "Data by CoinGecko API",
+  "token_count": 30,
+  "total_volume_24h_usd": 3146995556.5506673,
+  "change_24h_pct": -1.7539157382733908,
+  "total_active_pools": 303,
+  "narratives": [
+    {
+      "narrative": "Gaming & NFT",
+      "token_count": 1,
+      "volume_24h_usd": 39461.6245440462,
+      "change_24h_pct": 5.74,
+      "breadth_24h_pct": 100.0,
+      "active_pools": 3,
+      "change_7d_pct": 6.381760632142086,
+      "volume_7d_usd": 92005.60676563466,
+      "volume_trend_7d_pct": 133.9391196149696,
+      "coverage_7d_tokens": 1,
+      "momentum_score": 5.996704252856834,
+      "score_is_24h_only": false,
+      "volume_share_pct": 0.001253945988640002,
+      "tokens": [
+        {
+          "coin_id": "star-atlas",
+          "symbol": "ATLAS",
+          "address": "ATLASXmbPQxBUYbxPsV97usA3fPQYEqzQBUHgiFCUsXx",
+          "price_usd": 9.599759672e-05,
+          "volume_24h_usd": 39461.6245440462,
+          "market_cap_usd": 2569841.56803695,
+          "change_24h_pct": 5.74,
+          "change_7d_pct": 6.381760632142086,
+          "active_pools": 3,
+          "top_pool": "ATLAS / RAY"
+        }
+      ]
+    },
+    {
+      "narrative": "DeFi, DEX & Oracles",
+      "token_count": 6,
+      "volume_24h_usd": 8635134.24995062,
+      "change_24h_pct": -0.7478430074590899,
+      "breadth_24h_pct": 50.0,
+      "active_pools": 75,
+      "change_7d_pct": 5.509259380574322,
+      "volume_7d_usd": 13871152.89069339,
+      "volume_trend_7d_pct": -45.96113240292226,
+      "coverage_7d_tokens": 4,
+      "momentum_score": 1.7549979477542752,
+      "score_is_24h_only": false,
+      "volume_share_pct": 0.27439295972236283,
+      "tokens": [
+        {
+          "coin_id": "jupiter-exchange-solana",
+          "symbol": "JUP",
+          "address": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+          "price_usd": 0.2393009563,
+          "volume_24h_usd": 3767528.73631839,
+          "market_cap_usd": 794328225.045176,
+          "change_24h_pct": -2.73,
+          "change_7d_pct": 5.40689541488073,
+          "active_pools": 19,
+          "top_pool": "JUP / SOL"
+        },
+        {
+          "coin_id": "jito-governance-token",
+          "symbol": "JTO",
+          "address": "jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL",
+          "price_usd": 0.2295885185,
+          "volume_24h_usd": 146982.236617831,
+          "market_cap_usd": 126379351.155254,
+          "change_24h_pct": -2.92,
+          "change_7d_pct": 0.463086970046267,
+          "active_pools": 7,
+          "top_pool": "JTO / JitoSOL"
+        },
+        {
+          "coin_id": "pyth-network",
+          "symbol": "PYTH",
+          "address": "HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3",
+          "price_usd": 0.04900962204,
+          "volume_24h_usd": 461731.255356911,
+          "market_cap_usd": 385948702.558262,
+          "change_24h_pct": 2.09,
+          "change_7d_pct": 0.9913921237419521,
+          "active_pools": 7,
+          "top_pool": "PYTH / SOL 0.25%"
+        },
+        {
+          "coin_id": "raydium",
+          "symbol": "RAY",
+          "address": "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
+          "price_usd": 1.3547216217,
+          "volume_24h_usd": 3779734.32766845,
+          "market_cap_usd": 365725385.601174,
+          "change_24h_pct": 0.72,
+          "change_7d_pct": null,
+          "active_pools": 20,
+          "top_pool": "RAY / SOL 0.05%"
+        },
+        {
+          "coin_id": "orca",
+          "symbol": "ORCA",
+          "address": "orcaEKTdK7LKz57vaAYr9QeNsVEPfiu6QeMU1kektZE",
+          "price_usd": 1.265089743,
+          "volume_24h_usd": 475282.663249516,
+          "market_cap_usd": 76915846.4021592,
+          "change_24h_pct": 1.22,
+          "change_7d_pct": 7.535318721234496,
+          "active_pools": 13,
+          "top_pool": "ORCA / SOL"
+        },
+        {
+          "coin_id": "marinade",
+          "symbol": "MNDE",
+          "address": "MNDEFzGvMt87ueuHvVU9VcTqsAP5b3fTGPsHuuPA5ey",
+          "price_usd": 0.01927801392,
+          "volume_24h_usd": 3875.03073952087,
+          "market_cap_usd": 10533506.3603116,
+          "change_24h_pct": -2.44,
+          "change_7d_pct": null,
+          "active_pools": 9,
+          "top_pool": "MNDE / SOL"
+        }
+      ]
+    },
+    {
+      "narrative": "Liquid Staking",
+      "token_count": 4,
+      "volume_24h_usd": 9727594.410976503,
+      "change_24h_pct": -1.7447800369549096,
+      "breadth_24h_pct": 0.0,
+      "active_pools": 52,
+      "change_7d_pct": 2.4194917917579777,
+      "volume_7d_usd": 10014012.304279411,
+      "volume_trend_7d_pct": -38.724785735746785,
+      "coverage_7d_tokens": 3,
+      "momentum_score": -0.0790713054697545,
+      "score_is_24h_only": false,
+      "volume_share_pct": 0.3091073449636085,
+      "tokens": [
+        {
+          "coin_id": "jito-staked-sol",
+          "symbol": "JitoSOL",
+          "address": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+          "price_usd": 94.6250671308,
+          "volume_24h_usd": 8434579.42812501,
+          "market_cap_usd": 724716580.951324,
+          "change_24h_pct": -1.78,
+          "change_7d_pct": 2.399803305904058,
+          "active_pools": 20,
+          "top_pool": "JitoSOL / SOL"
+        },
+        {
+          "coin_id": "msol",
+          "symbol": "mSOL",
+          "address": "mSoLzYCxHdYgdzU16g5QSh3i5K3z3KZK7ytfqcJm7So",
+          "price_usd": 102.3316147546,
+          "volume_24h_usd": 538766.715340891,
+          "market_cap_usd": 159446163.560886,
+          "change_24h_pct": -1.48,
+          "change_7d_pct": 2.5066058595643703,
+          "active_pools": 19,
+          "top_pool": "mSOL / SOL"
+        },
+        {
+          "coin_id": "solblaze",
+          "symbol": "BLZE",
+          "address": "BLZEEuZUBVqFhj8adcCFPJvPVCiCyVmh3hkJMrU8KuJA",
+          "price_usd": 9.480235809e-05,
+          "volume_24h_usd": 100.188937703995,
+          "market_cap_usd": 0.0,
+          "change_24h_pct": -1.98,
+          "change_7d_pct": null,
+          "active_pools": 5,
+          "top_pool": "BLZE / USDC"
+        },
+        {
+          "coin_id": "jupiter-staked-sol",
+          "symbol": "JupSOL",
+          "address": "jupSoLaHXQiZZTSfEWMTRRgpnyFm8f6sZdosWBjx93v",
+          "price_usd": 88.0027570483,
+          "volume_24h_usd": 754148.078572897,
+          "market_cap_usd": 378603196.807716,
+          "change_24h_pct": -1.54,
+          "change_7d_pct": 2.4947862875907223,
+          "active_pools": 8,
+          "top_pool": "JupSOL / JitoSOL"
+        }
+      ]
+    },
+    {
+      "narrative": "Core & Majors",
+      "token_count": 5,
+      "volume_24h_usd": 3104254258.72388,
+      "change_24h_pct": -1.6716159185996544,
+      "breadth_24h_pct": 0.0,
+      "active_pools": 87,
+      "change_7d_pct": 1.7127313949591325,
+      "volume_7d_usd": 722037142.9398861,
+      "volume_trend_7d_pct": -44.64137421318862,
+      "coverage_7d_tokens": 4,
+      "momentum_score": -0.3178769931761396,
+      "score_is_24h_only": false,
+      "volume_share_pct": 98.64183799885517,
+      "tokens": [
+        {
+          "coin_id": "wrapped-solana",
+          "symbol": "SOL",
+          "address": "So11111111111111111111111111111111111111112",
+          "price_usd": 72.1978101606,
+          "volume_24h_usd": 2463763225.44201,
+          "market_cap_usd": 1005339392.67427,
+          "change_24h_pct": -1.69,
+          "change_7d_pct": 2.2591432641162257,
+          "active_pools": 20,
+          "top_pool": "SOL / USDC"
+        },
+        {
+          "coin_id": "usd-coin",
+          "symbol": "USDC",
+          "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "price_usd": 1.0000723432,
+          "volume_24h_usd": 556366829.362745,
+          "market_cap_usd": 68781726352.6776,
+          "change_24h_pct": null,
+          "change_7d_pct": null,
+          "active_pools": 20,
+          "top_pool": ""
+        },
+        {
+          "coin_id": "tether",
+          "symbol": "USDT",
+          "address": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
+          "price_usd": 0.994770103,
+          "volume_24h_usd": 46819255.0787341,
+          "market_cap_usd": 172497802472.517,
+          "change_24h_pct": -0.63,
+          "change_7d_pct": -0.321662353764407,
+          "active_pools": 20,
+          "top_pool": "USDT / USDC"
+        },
+        {
+          "coin_id": "paypal-usd",
+          "symbol": "PYUSD",
+          "address": "2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo",
+          "price_usd": 1.0006372695,
+          "volume_24h_usd": 10696201.1027329,
+          "market_cap_usd": 2329095268.26594,
+          "change_24h_pct": -0.06,
+          "change_7d_pct": 0.11682370924073204,
+          "active_pools": 7,
+          "top_pool": "PYUSD / USDC"
+        },
+        {
+          "coin_id": "coinbase-wrapped-btc",
+          "symbol": "cbBTC",
+          "address": "cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij",
+          "price_usd": 59598.9446332383,
+          "volume_24h_usd": 26608747.737658,
+          "market_cap_usd": 6433252450.61207,
+          "change_24h_pct": -2.45,
+          "change_7d_pct": -1.4314456312431778,
+          "active_pools": 20,
+          "top_pool": "cbBTC / USDC"
+        }
+      ]
+    },
+    {
+      "narrative": "AI & Agents",
+      "token_count": 2,
+      "volume_24h_usd": 40173.614607664895,
+      "change_24h_pct": -1.672278842540039,
+      "breadth_24h_pct": 0.0,
+      "active_pools": 11,
+      "change_7d_pct": null,
+      "volume_7d_usd": null,
+      "volume_trend_7d_pct": null,
+      "coverage_7d_tokens": 0,
+      "momentum_score": -1.672278842540039,
+      "score_is_24h_only": true,
+      "volume_share_pct": 0.0012765704268009217,
+      "tokens": [
+        {
+          "coin_id": "goatseus-maximus",
+          "symbol": "GOAT",
+          "address": "CzLSujWBLFsSjncfkh59rUFqvafWcY5tzedWJSuypump",
+          "price_usd": 0.01163767418,
+          "volume_24h_usd": 34506.2067954365,
+          "market_cap_usd": 11637394.2777671,
+          "change_24h_pct": -0.61,
+          "change_7d_pct": null,
+          "active_pools": 3,
+          "top_pool": "GOAT / SOL"
+        },
+        {
+          "coin_id": "ai16z",
+          "symbol": "ai16z",
+          "address": "HeLp6NuQkmYB4pYWo2zYs22mESHXPQYzXbB8n4V98jwC",
+          "price_usd": 0.000207558902,
+          "volume_24h_usd": 5667.4078122284,
+          "market_cap_usd": 228275.231998022,
+          "change_24h_pct": -8.14,
+          "change_7d_pct": null,
+          "active_pools": 8,
+          "top_pool": "ai16z / SOL"
+        }
+      ]
+    },
+    {
+      "narrative": "Memecoins",
+      "token_count": 8,
+      "volume_24h_usd": 24069927.9280879,
+      "change_24h_pct": -10.817122000917982,
+      "breadth_24h_pct": 25.0,
+      "active_pools": 62,
+      "change_7d_pct": -5.531414541138124,
+      "volume_7d_usd": 34379318.08518719,
+      "volume_trend_7d_pct": 106.2505532042046,
+      "coverage_7d_tokens": 7,
+      "momentum_score": -8.702839017006038,
+      "score_is_24h_only": false,
+      "volume_share_pct": 0.7648542076262181,
+      "tokens": [
+        {
+          "coin_id": "dogwifcoin",
+          "symbol": "$WIF",
+          "address": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
+          "price_usd": 0.1384339606,
+          "volume_24h_usd": 308699.181360714,
+          "market_cap_usd": 138285336.743102,
+          "change_24h_pct": 0.08,
+          "change_7d_pct": 9.114547120261962,
+          "active_pools": 5,
+          "top_pool": "$WIF / SOL"
+        },
+        {
+          "coin_id": "bonk",
+          "symbol": "Bonk",
+          "address": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+          "price_usd": 2.161483417e-06,
+          "volume_24h_usd": 8173781.43247407,
+          "market_cap_usd": 190198142.450207,
+          "change_24h_pct": -1.19,
+          "change_7d_pct": 2.003259287406678,
+          "active_pools": 7,
+          "top_pool": "Bonk / USDC"
+        },
+        {
+          "coin_id": "popcat",
+          "symbol": "POPCAT",
+          "address": "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr",
+          "price_usd": 0.02822649641,
+          "volume_24h_usd": 147472.633735217,
+          "market_cap_usd": 27661364.4090914,
+          "change_24h_pct": -0.53,
+          "change_7d_pct": 10.486068501176614,
+          "active_pools": 3,
+          "top_pool": "POPCAT / SOL"
+        },
+        {
+          "coin_id": "pudgy-penguins",
+          "symbol": "PENGU",
+          "address": "2zMMhcVQEXDtdE6vsFS7S7D5oUodfJHE8vd1gnBouauv",
+          "price_usd": 0.004444776307,
+          "volume_24h_usd": 451739.172608894,
+          "market_cap_usd": 279400399.189831,
+          "change_24h_pct": -1.23,
+          "change_7d_pct": 2.238715277379155,
+          "active_pools": 16,
+          "top_pool": "PENGU / SOL"
+        },
+        {
+          "coin_id": "fartcoin",
+          "symbol": "Fartcoin",
+          "address": "9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump",
+          "price_usd": 0.08420457866,
+          "volume_24h_usd": 309017.20290104,
+          "market_cap_usd": 84197295.9134179,
+          "change_24h_pct": -2.13,
+          "change_7d_pct": 3.5218210380966175,
+          "active_pools": 15,
+          "top_pool": "Fartcoin / SOL"
+        },
+        {
+          "coin_id": "official-trump",
+          "symbol": "TRUMP",
+          "address": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
+          "price_usd": 0.78505327,
+          "volume_24h_usd": 13634347.977958,
+          "market_cap_usd": 230702062.343765,
+          "change_24h_pct": -18.41,
+          "change_7d_pct": -11.651164523930756,
+          "active_pools": 7,
+          "top_pool": "TRUMP / USDC"
+        },
+        {
+          "coin_id": "book-of-meme",
+          "symbol": "BOME",
+          "address": "ukHH6c7mMyiWCf1b9pnWe25TSpkDDt3H5pQZgZ74J82",
+          "price_usd": 0.000515052467,
+          "volume_24h_usd": 795264.044226394,
+          "market_cap_usd": 35538444.8799357,
+          "change_24h_pct": 2.1,
+          "change_7d_pct": null,
+          "active_pools": 3,
+          "top_pool": "BOME / SOL"
+        },
+        {
+          "coin_id": "cat-in-a-dogs-world",
+          "symbol": "MEW",
+          "address": "MEW1gQWJ3nEXg2qgERiKu7FAFj79PHvQVREQUzScPP5",
+          "price_usd": 0.0003077385573,
+          "volume_24h_usd": 249606.282823571,
+          "market_cap_usd": 27354538.425084,
+          "change_24h_pct": -0.14,
+          "change_7d_pct": 4.828160927003022,
+          "active_pools": 6,
+          "top_pool": "MEW / SOL"
+        }
+      ]
+    },
+    {
+      "narrative": "DePIN",
+      "token_count": 4,
+      "volume_24h_usd": 229005.998620717,
+      "change_24h_pct": -4.441171448394648,
+      "breadth_24h_pct": 0.0,
+      "active_pools": 13,
+      "change_7d_pct": -15.175922933742221,
+      "volume_7d_usd": 2199278.2203782583,
+      "volume_trend_7d_pct": -72.67460660048152,
+      "coverage_7d_tokens": 3,
+      "momentum_score": -8.735072042533679,
+      "score_is_24h_only": false,
+      "volume_share_pct": 0.0072769724172004864,
+      "tokens": [
+        {
+          "coin_id": "helium",
+          "symbol": "HNT",
+          "address": "hntyVP6YFm1Hg25TN9WGLqM12b8TQmcknKrdu1oxWux",
+          "price_usd": 0.2047749434,
+          "volume_24h_usd": 58119.2877208428,
+          "market_cap_usd": 42104421.7496637,
+          "change_24h_pct": -3.99,
+          "change_7d_pct": -4.977393581790357,
+          "active_pools": 4,
+          "top_pool": "HNT / SOL"
+        },
+        {
+          "coin_id": "helium-mobile",
+          "symbol": "MOBILE",
+          "address": "mb1eu7TzEc71KxDpsmsKoucSSuuoGLv1drys1oP2jh6",
+          "price_usd": 2.92306702e-05,
+          "volume_24h_usd": 2105.19178003209,
+          "market_cap_usd": 2609714.23533088,
+          "change_24h_pct": -14.64,
+          "change_7d_pct": null,
+          "active_pools": 2,
+          "top_pool": "MOBILE / SOL"
+        },
+        {
+          "coin_id": "render-token",
+          "symbol": "RENDER",
+          "address": "rndrizKT3MK1iimdxRdWabcF7Zg7AR5T4nud4EkHBof",
+          "price_usd": 1.2920750181,
+          "volume_24h_usd": 86926.9693297835,
+          "market_cap_usd": 719473362.689375,
+          "change_24h_pct": -1.22,
+          "change_7d_pct": -0.2286339104206947,
+          "active_pools": 6,
+          "top_pool": "RENDER / SOL 0.25%"
+        },
+        {
+          "coin_id": "hivemapper",
+          "symbol": "HONEY",
+          "address": "4vMsoUT2BWatFweudnQM1xedRLfJgJ7hswhcpz4xgBTy",
+          "price_usd": 0.0001397708497,
+          "volume_24h_usd": 81854.5497900586,
+          "market_cap_usd": 2578316.6920793,
+          "change_24h_pct": -7.92,
+          "change_7d_pct": -39.0808344204756,
+          "active_pools": 1,
+          "top_pool": "HONEY / SOL"
+        }
+      ]
+    }
+  ],
+  "exclusions": [],
+  "pool_lookup_failures": 0,
+  "candle_lookup_failures": 0,
+  "outside_watchlist": [
+    {
+      "name": "ANT / USDC",
+      "symbol": "ANT",
+      "coin_id": null,
+      "narrative": "Unclassified",
+      "volume_24h_usd": 13737765.9095315,
+      "change_24h_pct": 3.581,
+      "reserve_usd": 458545.0779,
+      "age_hours": 308.1
+    },
+    {
+      "name": "BRK.Bx / SOL",
+      "symbol": "BRK.Bx",
+      "coin_id": "berkshire-hathaway-xstock",
+      "narrative": "Tokenized Stocks & RWA",
+      "volume_24h_usd": 11685111.9405978,
+      "change_24h_pct": -40.513,
+      "reserve_usd": 46907.9897,
+      "age_hours": 2084.3
+    }
+  ],
+  "comparison": {
+    "previous_generated_at": "2026-12-02T15:30:47.828309+00:00",
+    "rows": [
+      {
+        "narrative": "Gaming & NFT",
+        "rank_now": 1,
+        "rank_before": 1,
+        "score_now": 5.996704252856834,
+        "score_before": 5.798704252856835,
+        "places": 0
+      },
+      {
+        "narrative": "DeFi, DEX & Oracles",
+        "rank_now": 2,
+        "rank_before": 3,
+        "score_now": 1.7549979477542752,
+        "score_before": 1.220183513711682,
+        "places": 1
+      },
+      {
+        "narrative": "Liquid Staking",
+        "rank_now": 3,
+        "rank_before": 4,
+        "score_now": -0.0790713054697545,
+        "score_before": -0.3676337822491308,
+        "places": 1
+      },
+      {
+        "narrative": "Core & Majors",
+        "rank_now": 4,
+        "rank_before": 5,
+        "score_now": -0.3178769931761396,
+        "score_before": -0.5075670521429018,
+        "places": 1
+      },
+      {
+        "narrative": "AI & Agents",
+        "rank_now": 5,
+        "rank_before": 2,
+        "score_now": -1.672278842540039,
+        "score_before": 2.204992497402855,
+        "places": -3
+      },
+      {
+        "narrative": "Memecoins",
+        "rank_now": 6,
+        "rank_before": 6,
+        "score_now": -8.702839017006038,
+        "score_before": -6.329809096729186,
+        "places": 0
+      },
+      {
+        "narrative": "DePIN",
+        "rank_now": 7,
+        "rank_before": 7,
+        "score_now": -8.735072042533679,
+        "score_before": -9.237882666284625,
+        "places": 0
+      }
+    ],
+    "headline": "AI & Agents slipped 3 place(s) since the previous snapshot; the top spot is unchanged."
+  }
+}

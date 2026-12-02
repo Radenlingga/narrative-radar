@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "narrativaradar"
+version = "0.1.0"
+description = "NarrativeRadar: a Solana narrative rotation tracker powered by the CoinGecko API. It groups the highest-volume Solana pools into narratives, measures 24h and 7d momentum per narrative, and publishes a daily market story as a Markdown/HTML report plus a 60-second text recap."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+
+[project.scripts]
+narrativaradar = "narrativaradar.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
