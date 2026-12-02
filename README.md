@@ -117,12 +117,33 @@ live on-chain data itself.
 
 ## Sample output and screenshots
 
-- [`docs/sample-output.md`](docs/sample-output.md) — a real live run
-  (2026-12-02) with the verbatim recap, the momentum table, and honest
-  reading notes.
+All screenshots below come from one real live run on 2026-12-02
+(15:33 UTC) against the CoinGecko API — no mock data.
+
+![The shareable HTML daily story page: headline cards, today's story, what changed, the narrative momentum table, and the blind-spot scan](docs/images/report-page.png)
+
+*The product's face: the self-contained HTML page each run publishes
+(`narrative-report-20261202.html`). One page, no build step, readable
+on a phone.*
+
+![Terminal view of the narrative momentum ranking for the 2026-12-02 run](docs/images/terminal-ranking.png)
+
+*The same run's momentum ranking: all 7 narratives scored
+(0.6 × 24h + 0.4 × 7d), with 24h volume, volume share, verified token
+counts and active pools.*
+
+![Terminal view of the 60-second recap and the day-over-day ranking changes](docs/images/terminal-recap.png)
+
+*The 60-second recap script, verbatim, plus the run-over-run
+comparison against the previous snapshot: who climbed, who slipped,
+who held.*
+
+- [`docs/sample-output.md`](docs/sample-output.md) — the same live run
+  with the verbatim recap, the momentum table, and honest reading
+  notes.
 - [`docs/examples/`](docs/examples/) — the complete files from that
-  run. Open `narrative-report-20261202.html` in any browser: that page
-  is the product's face, and the place to take screenshots from.
+  run: the Markdown report, the HTML page shown above, the recap text,
+  and the snapshot JSON behind every number.
 
 ## Running the tests
 
